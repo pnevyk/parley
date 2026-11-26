@@ -65,6 +65,7 @@ Each rule fixes a common problem in conversations with agents.
 | Asks about everything | A cheap guess is fine if it is visible | Proceed, list `Assumed: A1 …`. Ask only when a wrong guess is costly |
 | Asks what it could find itself | Look before you ask | Check files, notes, and earlier messages first |
 | Long words, filler | Plain words are faster to read | Simple English, no pleasantries, one term per concept |
+| Many topics at once | Finish one thing before the next | Tracks: one at a time |
 | "This might work" | Uncertainty is information | `high\|med\|low` + basis: "Works (med, not tested)" |
 
 ## Keywords
@@ -86,6 +87,9 @@ A few are useful in your first message.
 - `more`: expand on the details.
 - `refine`: apply your feedback and see the new version.
 - `ok`: accept as proposed.
+- `split`: separate the independent parts of the discussion into tracks. The agent also does this on its own.
+- `switch`: park the current track and open another. `switch T2`, or just `switch` for the next one.
+- `done`: mark the current track complete.
 
 **Checking in**
 - `recap`: goal, progress, next step.
