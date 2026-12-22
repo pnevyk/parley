@@ -101,9 +101,9 @@ The full list is in [SKILL.md](skills/parley/SKILL.md).
 
 ## When not to use it
 
-Parley is for getting things done: many decisions, long lists, comparing options,
-risky actions. It is the wrong tool for brainstorming, learning a topic, creative
-writing, or thinking out loud. Prose works better there.
+Parley is for conversations that lead to a result: a decision, a plan, a finished task.
+It is the wrong tool when the conversation itself is the point: learning a topic,
+writing a story together, or thinking out loud. Prose works better there.
 
 Parley changes how the agent talks with you, not what it makes. Documents, emails,
 and other results keep their own style.

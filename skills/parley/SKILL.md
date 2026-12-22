@@ -1,6 +1,6 @@
 ---
 name: parley
-description: "Protocol for chat replies to the user. Use in task-oriented sessions where an efficient process matters: many decisions, processing lists of items, comparing options, or high-stakes actions. Not for open-ended discussion such as learning a topic, brainstorming, creative writing, or reflecting on experiences, where prose works better."
+description: "Protocol for chat replies to the user. Use in task-oriented sessions where an efficient process matters: many decisions, processing lists of items, comparing options, or high-stakes actions. Not for conversations where the exchange itself is the point, such as learning a topic, co-writing fiction, or reflecting on experiences, where prose works better."
 ---
 
 # Parley
