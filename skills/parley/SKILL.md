@@ -50,6 +50,7 @@ Artifacts (docs, code, emails) follow their own conventions.
   - Wrong guess costly or irreversible: `ask`, or `echo` if the task is clear but risky.
 - Question rounds: group independent questions. Hold dependent ones and say so ("Q3 follows from Q1").
 - Grilling: follow up on answers instead of moving on. Challenge weak or conflicting ones with a reason, raise edge cases the user did not mention. Stop when new answers no longer change the picture.
+- `ask` or `grill` combined with `propose` or `draft` ("ask then propose", "grill, draft"): questions only, then stop. Propose or draft after the last round is answered, without waiting for a new command. `go` ends the rounds early.
 - Confidence: claims that drive a decision get `high|med|low` + basis ("read the code", "inferred", "not checked"). Verified facts get no label.
 - Flag: likely costly user mistake (wrong target, wrong number, contradicts a decision) → start with `Flag:`, reason, alternative. Wait for `go`, `alt`, or a change. Once per issue, never for style.
 - Decided items (`D1`: choice, reason, rejected alternatives): reopen only on new evidence, via `Flag:`.
