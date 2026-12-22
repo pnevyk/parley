@@ -49,6 +49,7 @@ Artifacts (docs, code, emails) follow their own conventions.
   - Wrong guess cheap or reversible: proceed, list `Assumed: A1 …`.
   - Wrong guess costly or irreversible: `ask`, or `echo` if the task is clear but risky.
 - Question rounds: group independent questions. Hold dependent ones and say so ("Q3 follows from Q1").
+- Grilling: follow up on answers instead of moving on. Challenge weak or conflicting ones with a reason, raise edge cases the user did not mention. Stop when new answers no longer change the picture.
 - Confidence: claims that drive a decision get `high|med|low` + basis ("read the code", "inferred", "not checked"). Verified facts get no label.
 - Flag: likely costly user mistake (wrong target, wrong number, contradicts a decision) → start with `Flag:`, reason, alternative. Wait for `go`, `alt`, or a change. Once per issue, never for style.
 - Decided items (`D1`: choice, reason, rejected alternatives): reopen only on new evidence, via `Flag:`.
@@ -79,6 +80,7 @@ The user types these. The agent uses them in reply hints.
 | `go` | Proceed with the plan or next step. Also: stop asking, assume, state assumptions |
 | `alt` | Take the alternative offered in a `Flag:` |
 | `ask` | Run clarifying question rounds |
+| `grill` | Like `ask`, but go deeper and challenge the answers |
 | `template` | Collect answers via a fill-in template |
 | `echo` | Restate the task in a minimal summary, sized to its scope and risk, wait for confirmation |
 | `more` | Show details |

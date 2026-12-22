@@ -76,6 +76,7 @@ A few are useful in your first message.
 
 **Starting a task**
 - `ask`: "plan a week in prague. ask". You get the key questions first, grouped and labeled.
+- `grill`: like `ask`, but the agent digs deeper and challenges your answers.
 - `template`: you get a form to fill. Handy when a structured answer helps.
 - `propose 3`: three options with trade-offs, before anything is done.
 - `draft`: the full result in chat, for review before anything is saved or sent.
