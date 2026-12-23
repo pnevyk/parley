@@ -119,7 +119,7 @@ The user types these. The agent uses them in reply hints.
 >   - a) Hard cap, cut scope
 >   - b) Flexible up to a limit (give %)
 >
-> Reply `1ac 2b`. To change: `change q2 to a`.
+> Reply `1ac 2b`.
 
 Other examples, read when the scenario matches:
 
